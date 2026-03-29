@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "input-controller": {
+      "command": "uv",
+      "args": ["run", "main.py"],
+      "cwd": "C:/Users/qingy/Desktop/archive/controller_mcp"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+mss>=9.0.1
+Pillow>=10.0.0
+pyautogui>=0.9.54
+numpy>=1.24.0
+pywin32>=306
+psutil>=5.9.0
+mcp[dev]>=1.0.0
